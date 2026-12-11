@@ -1,0 +1,14 @@
+{
+  "name": "sample-express-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sample Express backend used to demo the API Doc Generator",
+  "main": "app.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "joi": "^17.13.1"
+  }
+}

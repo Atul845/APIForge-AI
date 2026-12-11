@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+cli/node_modules/
+
+# Environment secrets
+.env
+server/.env
+client/.env
+
+# Build output
+client/dist/
+client/.vite/
+
+# Generated artifacts (user-run output, not source)
+generated/openapi.json
+generated/swagger.yaml
+generated/tests/*
+!generated/tests/.gitkeep
+
+# Uploaded/extracted user projects (temporary working data)
+server/tmp/
+server/uploads/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS/editor
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+build/
+coverage/
